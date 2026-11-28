@@ -1,7 +1,7 @@
 ################## Hero area ##################
 hero_area:
   enable : true
-  bg_image : "images/oldschool-head.jpg"
+  bg_image : "images/old-head1.png"
   overlay : true
 
 ################### Gallery ###################
@@ -9,14 +9,14 @@ gallery:
   enable : true
   title : "FEATURED WORKS"
   images:
-    - "images/slider/slider-img-1.jpg"
-    - "images/slider/slider-img-2.jpg"
-    - "images/slider/slider-img-3.jpg"
-    - "images/slider/slider-img-4.jpg"
-    - "images/slider/slider-img-1.jpg"
-    - "images/slider/slider-img-2.jpg"
-    - "images/slider/slider-img-3.jpg"
-    - "images/slider/slider-img-4.jpg"
+    - "images/slider/old-slider-1.jpg"
+    - "images/slider/old-slider-2.jpg"
+    - "images/slider/old-slider-3.jpg"
+    - "images/slider/old-slider-4.jpg"
+    - "images/slider/old-slider-5.jpg"
+    - "images/slider/old-slider-6.jpg"
+    - "images/slider/old-slider-7.jpg"
+    - "images/slider/old-slider-8.jpg"
 
 ################ About #######################
 about:
