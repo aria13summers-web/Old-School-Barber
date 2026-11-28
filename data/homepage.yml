@@ -63,7 +63,7 @@ pricing:
 ################### Subscription ################
 subscription:
   enable : true
-  bg_image : "images/subscribe-bg.jpg"
+  bg_image : "images/oldschool-header.jpg"
   title : "SUBSCRIBE to our <span>NEWSLETTER</span>"
   description : "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod"
   #Mailchimp subscription configaration 

@@ -337,6 +337,7 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
   transition: all 0.8s ease-out;
   width: 100%;
   height: auto;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
 }
 
@@ -581,6 +582,7 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
   background-repeat: no-repeat;
   background-attachment: fixed;
   background-size: cover;
+  background-position: center center;
   position: relative;
 }
 
