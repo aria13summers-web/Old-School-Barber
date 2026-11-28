@@ -10,7 +10,7 @@
 							{{ range site.Params.footer.contactItem }}
 							<li>
 								<h4><i class="{{.icon}}"></i>{{ .title }}</h4>
-								<a href="{{ .link | safeURL }}">{{.content | markdownify }}</a>
+								<a href="{{ .link | safeURL }}">{{ .content }}</a>
 							</li>
 							{{end}}
 						</ul>

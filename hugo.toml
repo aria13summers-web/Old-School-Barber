@@ -23,20 +23,20 @@ socialTitle = "Follow <span>US</span>"
 [[params.footer.contactItem]]
 title = "Telephone"
 icon = "fa fa-phone"
-content = "016742 323313"
-link = "tel:01612345678"
+content = "+44 7557 144395"
+link = "tel:+447557144395"
 
 [[params.footer.contactItem]]
 title = "Address"
 icon = "fa fa-map-marker"
-content = "2046 Blue Spruce Lane Laurel Canada"
-link = "https://maps.app.goo.gl/GvGx9KQLvUewKz769"
+content = "113 Cowgate, Kirkintilloch, Glasgow G66 1JD, United Kingdom"
+link = "https://www.google.com/maps/search/?api=1&query=113+Cowgate%2C+Kirkintilloch%2C+Glasgow+G66+1JD%2C+United+Kingdom"
 
 [[params.footer.contactItem]]
 title = "E-mail"
 icon = "fa fa-envelope"
-content = "rest@gmail.com"
-link = "mailto:rest@gmail"
+content = "theoldschoolglasgow@gmail.com"
+link = "mailto:theoldschoolglasgow@gmail.com"
 
 ######################### footer gallery
 [[params.footer.gallery]]

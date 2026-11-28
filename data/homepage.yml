@@ -22,14 +22,14 @@ gallery:
 about:
   enable : true
   image : "images/oldlogo.png"
-  title : "Featured Your <span> Restaurant’s</span> Website Has To Look Good"
-  description : "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in </br>voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat Ut enim ad minim veniam"
+  title : "The <span>Old School</span> Barber Shop"
+  description : "The Old School Barbershop is an award winning traditional barbershop located in the heart of Kirkintilloch. Known for quality cuts, great customer service and style."
   
 ################# Blog ######################
 blog:
   enable : true
   title : "Our Latest <span>Blog</span>"
-  bg_image : "images/blog/blog-bg.jpg"
+  bg_image : "images/blog/old-head.jpg"
   overlay : true
 
 

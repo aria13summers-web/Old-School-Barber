@@ -111,7 +111,7 @@ a:active {
 
 .heading span {
   font-size: 45px;
-  color: #ff530a;
+  color: #B8860B;
   font-weight: 600;
 }
 
@@ -136,7 +136,7 @@ a:active {
 }
 
 .title span {
-  color: #ff5333;
+  color: #B8860B;
 }
 
 .before-border {
@@ -239,7 +239,7 @@ nav .block .navbar-default .navbar-nav > li > a:before {
 }
 
 nav .block .navbar-default .navbar-nav > li > a:hover:before {
-  background-color: #e94c3d;
+  background-color: #DAA520;
   content: "";
   width: 100%;
 }
@@ -262,7 +262,7 @@ nav .block .navbar-default .navbar-nav > li.current > a:before {
   -o-transition: 0.3s all;
   transition: 0.3s all;
   width: 100%;
-  background-color: #e94c3d;
+  background-color: #DAA520;
 }
 
 nav .block .navbar-default .navbar-nav > .active > a,
@@ -279,7 +279,7 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
   bottom: 0px;
   width: 100%;
   height: 2px;
-  background: #ff5333;
+  background: #DAA520;
 }
 
 /*--
@@ -309,6 +309,7 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
   padding-bottom: 100px;
   background-repeat: no-repeat;
   background-size: cover;
+  background-position: center center;
   background-attachment: fixed;
   position: relative;
 }
@@ -387,14 +388,14 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
 }
 
 .post-content h3 a:hover {
-  color: #ff5333;
+  color: #DAA520;
 }
 
 #blog .block .btn-more-info {
   float: right;
   padding: 28px 102.5px;
   border-radius: 0px;
-  background: #ff530a;
+  background: #DAA520;
   color: #fff;
   border: 1px solid transparent;
   text-transform: uppercase;
@@ -407,8 +408,8 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
 
 #blog .block .btn-more-info:hover {
   background: transparent;
-  color: #ff530a;
-  border: 1px solid #ff530a;
+  color: #DAA520;
+  border: 1px solid #DAA520;
 }
 
 .blog-single-page .post-thumb {
@@ -490,8 +491,8 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
   padding: 28px 105px;
   border-radius: 0px;
   background: none;
-  color: #ff4f02;
-  border: 1px solid #ff4f02;
+  color: #DAA520;
+  border: 1px solid #DAA520;
   font-size: 15px;
   text-transform: uppercase;
   font-weight: 600;
@@ -501,7 +502,7 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
 }
 
 #price .block .pricing-list .btn:hover {
-  background: #ff530a;
+  background: #DAA520;
   color: #fff;
 }
 
@@ -671,7 +672,7 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
 }
 
 #contact-us .block button {
-  background: #ff4f02;
+  background: #DAA520;
   float: right;
   color: #fff;
   font-weight: 600;
@@ -710,7 +711,7 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
 }
 
 #footer .block h3 span {
-  color: #ff4f02;
+  color: #B8860B;
 }
 
 #footer .block .blog ul,
@@ -730,7 +731,7 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
 #footer .block .gallary ul li h4 {
   padding-bottom: 10px;
   display: block;
-  color: #ff4f02;
+  color: #DAA520;
 }
 
 #footer .block .blog ul li h4 i,
@@ -744,7 +745,7 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
 #footer .block .blog ul li h4 a,
 #footer .block .info ul li h4 a,
 #footer .block .gallary ul li h4 a {
-  color: #ff4f02;
+  color: #DAA520;
   font-size: 20px;
   font-weight: 600;
 }
@@ -758,7 +759,7 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
 }
 
 #footer .block .info ul li p a:hover {
-  color: #ff4f02;
+  color: #DAA520;
 }
 
 #footer .block .social-media-link h3 {
@@ -768,7 +769,7 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
 }
 
 #footer .block .social-media-link h3 span {
-  color: #ff4f02;
+  color: #B8860B;
 }
 
 #footer .block .social-media-link ul li {
@@ -792,7 +793,7 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
 }
 
 #footer .block .social-media-link ul li a:hover {
-  background: #ff4f02;
+  background: #DAA520;
   color: #fff;
 }
 
@@ -814,7 +815,7 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
 }
 
 #footer-bottom p a {
-  color: #ff4f02;
+  color: #DAA520;
 }
 
 /* slider */
@@ -854,7 +855,7 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
 }
 
 .slick-dots li.slick-active button {
-  background: #ff4f02;
+  background: #DAA520;
 }
 
 .gallery-slider .slick-arrow {
@@ -900,11 +901,11 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
   text-align: center;
   margin-right: 6px;
   font-weight: 700;
-  color: #ff4f02;
+  color: #DAA520;
 }
 
 .pagination .page-item .page-link:hover {
-  background: #ff4f02;
+  background: #DAA520;
   color: #fff;
 }
 
@@ -914,13 +915,13 @@ nav .block .navbar-default .navbar-nav > .active > a:hover:before {
 }
 
 .pagination .page-item.active .page-link {
-  background: #ff4f02;
+  background: #DAA520;
   color: #fff;
-  border-color: #ff4f02;
+  border-color: #DAA520;
 }
 
 .btn-default {
-  background: #ff4f02;
+  background: #DAA520;
   color: #fff;
   font-weight: 600;
   text-transform: uppercase;
