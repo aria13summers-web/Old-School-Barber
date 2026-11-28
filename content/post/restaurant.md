@@ -1,5 +1,5 @@
 ---
-title: "Skillet Chicken with Potatoes"
+title: "Skin Fade"
 date: 2018-12-26T11:40:41+06:00
 image: "images/blog/blog-4.jpg"
 description: "this is meta description"

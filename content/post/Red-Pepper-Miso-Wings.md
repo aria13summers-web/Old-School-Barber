@@ -1,5 +1,5 @@
 ---
-title: "Red Pepper Miso Wings"
+title: "Classic Haircut"
 date: 2018-12-26T12:28:47+06:00
 image: images/blog/blog-2.jpg
 description: "this is meta description"

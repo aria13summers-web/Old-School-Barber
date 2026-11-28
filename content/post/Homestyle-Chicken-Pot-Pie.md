@@ -1,5 +1,5 @@
 ---
-title: "Homestyle Chicken Pot Pie"
+title: "Beard Care"
 date: 2018-12-26T12:23:10+06:00
 image: images/blog/blog-3.jpg
 description: "this is meta description"

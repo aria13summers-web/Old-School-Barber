@@ -16,7 +16,7 @@ URL = "blog"
 weight = 3
 
 [[main]]
-name = "Price"
+name = "Services"
 URL = "price"
 weight = 4
 
