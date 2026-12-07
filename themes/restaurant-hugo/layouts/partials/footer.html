@@ -8,10 +8,12 @@
 					<div class="info">
 						<ul>
 							{{ range site.Params.footer.contactItem }}
+							{{ if ne .icon "fa fa-map-marker" }}
 							<li>
 								<h4><i class="{{.icon}}"></i>{{ .title }}</h4>
 								<a href="{{ .link | safeURL }}">{{ .content }}</a>
 							</li>
+							{{ end }}
 							{{end}}
 						</ul>
 					</div>
@@ -20,18 +22,13 @@
 			<!-- .col-md-4 close -->
 			<div class="col-md-4">
 				<div class="block wow fadeInLeft" data-wow-delay="700ms">
-					<h3>{{ with site.Params.footer.blogTitle }} {{ . | safeHTML }} {{ end }}</h3>
-					<div class="blog">
-						<ul>
-							{{ range first 3 (where site.Pages "Type" "post") }}
-							{{ "<!-- post -->" | safeHTML }}
-							<li>
-								<h4><a href="{{ .Permalink }}">{{ .Title }}</a></h4>
-								<p>{{ .PublishDate.Format "02 Jan 2006" }}</p>
-							</li>
-							{{ end }}
-						</ul>
+					<h3>FIND <span>US</span></h3>
+					{{ range where site.Params.footer.contactItem "icon" "fa fa-map-marker" }}
+					<div class="footer-map">
+						<iframe src="https://www.google.com/maps?q=113+Cowgate%2C+Kirkintilloch%2C+Glasgow+G66+1JD%2C+United+Kingdom&amp;output=embed" title="Map to {{ .content }}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+						<a class="footer-map-link" href="{{ .link | safeURL }}" target="_blank" rel="noopener noreferrer">{{ .content }} <i class="fa fa-external-link" aria-hidden="true"></i></a>
 					</div>
+					{{ end }}
 				</div>
 			</div>
 			<!-- .col-md-4 close -->
@@ -50,7 +47,7 @@
 						<h3>{{ with site.Params.footer.socialTitle }} {{ . | safeHTML }} {{ end }}</h3>
 						<ul>
 							{{ range site.Params.footer.socialLink }}
-							<li><a href="{{ .link | safeURL }}"><i class="fa fa-{{ .icon }}"></i></a></li>
+							<li><a href="{{ .link | safeURL }}" aria-label="Follow us on {{ .icon | title }}"><i class="fa fa-{{ .icon }}" aria-hidden="true"></i></a></li>
 							{{ end }}
 						</ul>
 					</div>

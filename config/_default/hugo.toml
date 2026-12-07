@@ -1,7 +1,7 @@
 ######################## default configuration ####################
 baseURL = "/"
 languageCode = "en-us"
-title = "Restaurant Hugo"
+title = "The Old School Barber"
 theme = "restaurant-hugo"
 summaryLength = "10"
 pagination.pagerSize = 4

@@ -20,7 +20,7 @@ px      68    160    252    344    436    528    620    712    */
     padding-right: 0px;
     padding-top: 20px;
   }
-  nav .block .navbar-brand img {
+  nav .block .navbar-brand {
     padding-left: 25px;
   }
   /*--
@@ -155,7 +155,7 @@ px      68    160    252    */
     margin-bottom: 0px;
     background: #333333;
   }
-  nav .block .navbar-brand img {
+  nav .block .navbar-brand {
     padding-left: 10px;
   }
   nav .block .navbar-default {
@@ -206,7 +206,13 @@ px      68    160    252    */
     padding: 70px 0;
   }
   #about-us .block p {
+    font-size: 18px;
+    line-height: 29px;
     padding: 40px 0px 0px;
+  }
+  #about-us .block .established-year {
+    font-size: 13px;
+    padding: 0;
   }
   /*--
     custom title Start
